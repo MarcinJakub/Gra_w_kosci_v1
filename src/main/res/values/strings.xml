@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Gra_w_kosci</string>
+    <string name="naglowek">Gra w kosci. Autor Marcin Panter</string>
+    <string name="rzuc_koscmi">RZUC KOSCMI</string>
+    <string name="wynik_losu">Wynik tego losowania: </string>
+    <string name="wynik_gry">Wynik gry: </string>
+    <string name="reset_wyniku">RESETUJ WYNIK</string>
+</resources>
